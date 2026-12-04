@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Memories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="photo-page">
+
+    <div class="photo-sky">
+        <div class="photo-glow"></div>
+        <div id="particles"></div>
+    </div>
+
+    <main class="scrapbook">
+
+        <header class="scrapbook-header">
+            <p class="small-heading">✦ A little collection of memories ✦</p>
+            <h1>My Happy Place</h1>
+            <p class="subtitle">Little moments, big happiness ♡</p>
+        </header>
+
+        <section class="memory-grid">
+
+            <!-- PHOTO 1 -->
+            <button class="photo-card" type="button">
+                <span class="tape tape-one"></span>
+                <img src="images/photo1.jpg" alt="Memory 1">
+                <span class="photo-caption">Our skies ♡</span>
+            </button>
+
+            <!-- PHOTO 2 -->
+            <button class="photo-card" type="button">
+                <span class="tape tape-two"></span>
+                <img src="images/photo2.jpg" alt="Memory 2">
+                <span class="photo-caption">My favourite ♡</span>
+            </button>
+
+            <!-- PHOTO 3 -->
+            <button class="photo-card" type="button">
+                <span class="tape tape-three"></span>
+                <img src="images/photo3.jpg" alt="Memory 3">
+                <span class="photo-caption">Dream bigger ♡</span>
+            </button>
+
+            <!-- PHOTO 4 -->
+            <button class="photo-card" type="button">
+                <span class="tape tape-four"></span>
+                <img src="images/photo4.jpg" alt="Memory 4">
+                <span class="photo-caption">Always with you ♡</span>
+            </button>
+
+            <!-- PHOTO 5 -->
+            <button class="photo-card" type="button">
+                <span class="tape tape-five"></span>
+                <img src="images/photo5.jpg" alt="Memory 5">
+                <span class="photo-caption">Good vibes ♡</span>
+            </button>
+
+            <!-- PHOTO 6 -->
+            <button class="photo-card" type="button">
+                <span class="tape tape-six"></span>
+                <img src="images/photo6.jpg" alt="Memory 6">
+                <span class="photo-caption">Cutiee ♡</span>
+            </button>
+
+            <!-- PHOTO 7 -->
+            <button class="photo-card" type="button">
+                <span class="tape tape-seven"></span>
+                <img src="images/photo7.jpg" alt="Memory 7">
+                <span class="photo-caption">Forever ♡</span>
+            </button>
+
+            <!-- PHOTO 8 -->
+            <button class="photo-card" type="button">
+                <span class="tape tape-eight"></span>
+                <img src="images/photo8.jpg" alt="Memory 8">
+                <span class="photo-caption">Endless memories ♡</span>
+            </button>
+
+        </section>
+
+        <p class="scrapbook-note">
+            Thank you for being a part of my story ♡
+        </p>
+
+        <a href="video.html" class="memory-next">
+            View More Memories →
+        </a>
+
+    </main>
+
+    <!-- PHOTO VIEWER -->
+    <div class="photo-viewer" id="photoViewer">
+        <button class="viewer-close" id="viewerClose" aria-label="Close photo">×</button>
+        <button class="viewer-arrow viewer-prev" id="viewerPrev" aria-label="Previous photo">‹</button>
+
+        <div class="viewer-content">
+            <img src="" alt="Selected memory" id="viewerImage">
+            <p id="viewerCaption"></p>
+        </div>
+
+        <button class="viewer-arrow viewer-next" id="viewerNext" aria-label="Next photo">›</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
