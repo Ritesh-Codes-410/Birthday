@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Moments, Moving Memories ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="video-page">
+
+    <!-- Midnight background -->
+    <div class="video-sky">
+        <div class="video-moon"></div>
+        <div class="video-stars"></div>
+        <div class="video-glow"></div>
+        <div class="video-particles" id="videoParticles"></div>
+    </div>
+
+    <!-- Heading -->
+    <header class="video-heading">
+        <h1>Little Moments, Moving Memories ♡</h1>
+        <p>Some memories deserve to move forever.</p>
+    </header>
+
+    <!-- Album -->
+    <main class="album-scene">
+
+        <div class="memory-album" id="memoryAlbum">
+
+            <!-- Album cover -->
+            <section class="album-cover" id="albumCover">
+                <div class="cover-decoration">
+                    <span class="cover-flower">✿</span>
+                    <span class="cover-star">✧</span>
+                    <span class="cover-moon">☾</span>
+                </div>
+
+                <div class="cover-content">
+                    <p class="cover-small">A collection of</p>
+                    <h2>Moving<br>Memories</h2>
+                    <p class="cover-heart">♡</p>
+                    <p class="cover-date">Moments to remember forever</p>
+                </div>
+
+                <div class="cover-ribbon"></div>
+                <div class="cover-bow">🎀</div>
+            </section>
+
+            <!-- Album inside -->
+            <section class="album-inside" id="albumInside">
+
+                <!-- Spread 1 -->
+                <div class="album-spread active-spread" id="spreadOne">
+
+                    <div class="album-page">
+                        <h2>Little Moments ♡</h2>
+                        <p class="page-subtitle">The memories that make us smile</p>
+
+
+<div class="video-grid">
+
+    <button class="video-card" data-video="1">
+        <video src="videos/video1.mp4" muted playsinline preload="metadata"></video>
+        <span class="video-play">▶</span>
+        <span class="video-caption">Memory No. 01</span>
+    </button>
+
+    <button class="video-card" data-video="2">
+        <video src="videos/video2.mp4" muted playsinline preload="metadata"></video>
+        <span class="video-play">▶</span>
+        <span class="video-caption">Memory No. 02</span>
+    </button>
+
+    <button class="video-card" data-video="3">
+        <video src="videos/video3.mp4" muted playsinline preload="metadata"></video>
+        <span class="video-play">▶</span>
+        <span class="video-caption">Memory No. 03</span>
+    </button>
+
+    <button class="video-card" data-video="4">
+        <video src="videos/video4.mp4" muted playsinline preload="metadata"></video>
+        <span class="video-play">▶</span>
+        <span class="video-caption">Memory No. 04</span>
+    </button>
+
+</div>
+
+
+                        <span class="page-number">01</span>
+                    </div>
+
+                    <div class="album-page page-decoration">
+                        <span class="big-flower">✿</span>
+                        <h2>Captured in time</h2>
+                        <p>
+                            Every little moment has its own story.
+                            Some are funny, some are beautiful,
+                            and some are simply unforgettable.
+                        </p>
+                        <span class="page-heart">♡</span>
+                        <span class="page-number">02</span>
+                    </div>
+
+                </div>
+
+                <!-- Spread 2 -->
+                <div class="album-spread" id="spreadTwo">
+
+                    <div class="album-page">
+                        <h2>More Memories ♡</h2>
+                        <p class="page-subtitle">A few more moments to keep</p>
+
+
+<div class="video-grid">
+
+    <button class="video-card" data-video="5">
+        <video src="videos/video5.mp4" muted playsinline preload="metadata"></video>
+        <span class="video-play">▶</span>
+        <span class="video-caption">Memory No. 05</span>
+    </button>
+
+    <button class="video-card" data-video="6">
+        <video src="videos/video6.mp4" muted playsinline preload="metadata"></video>
+        <span class="video-play">▶</span>
+        <span class="video-caption">Memory No. 06</span>
+    </button>
+
+    <button class="video-card" data-video="7">
+        <video src="videos/video7.mp4" muted playsinline preload="metadata"></video>
+        <span class="video-play">▶</span>
+        <span class="video-caption">Memory No. 07</span>
+    </button>
+
+    <button class="video-card" data-video="8">
+        <video src="videos/video8.mp4" muted playsinline preload="metadata"></video>
+        <span class="video-play">▶</span>
+        <span class="video-caption">Memory No. 08</span>
+    </button>
+
+</div>
+
+
+                        <span class="page-number">03</span>
+                    </div>
+
+                    <div class="album-page page-decoration">
+                        <span class="big-flower">🌸</span>
+                        <h2>And the story continues...</h2>
+                        <p>
+                            Not every beautiful memory needs
+                            a perfect picture. Sometimes,
+                            all it needs is a little moment.
+                        </p>
+                        <span class="page-heart">♡</span>
+                        <span class="page-number">04</span>
+                    </div>
+
+                </div>
+
+                <!-- Album controls -->
+                <div class="album-controls">
+                    <button id="previousSpread">← Previous</button>
+                    <span id="spreadCounter">1 / 2</span>
+                    <button id="nextSpread">Next →</button>
+                </div>
+
+            </section>
+        </div>
+
+        <!-- Open album button -->
+        <button class="open-album-button" id="openAlbum">
+            Open Album ♡
+        </button>
+
+        <!-- Close album button -->
+        <button class="close-album-button" id="closeAlbum">
+            Close Album
+        </button>
+
+    </main>
+
+
+<!-- FAVOURITE SONG PLAYER -->
+<section class="music-player">
+    <div class="vinyl-wrapper">
+        <div class="vinyl-record" id="vinyl">
+            <div class="vinyl-center">♫</div>
+        </div>
+    </div>
+
+    <div class="music-info">
+        <p class="music-label">A LITTLE MUSIC FOR YOU ✦</p>
+        <h3>Your One of Most Listened Song</h3>
+        <p class="music-artist">A melody to remember</p>
+
+        <audio id="birthdaySong" preload="metadata">
+            <source src="images/audio1.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="music-progress">
+            <span id="currentTime">0:00</span>
+            <input type="range" id="progressBar"
+                   min="0" max="100" value="0">
+            <span id="duration">0:00</span>
+        </div>
+
+        <button id="playMusic" class="music-button">
+            ▶ Play
+        </button>
+    </div>
+</section>
+
+
+
+<!-- SECOND FAVOURITE SONG PLAYER -->
+<section class="music-player">
+    <div class="vinyl-wrapper">
+        <div class="vinyl-record" id="vinyl2">
+            <div class="vinyl-center">♫</div>
+        </div>
+    </div>
+
+    <div class="music-info">
+        <p class="music-label">A LITTLE MUSIC FOR YOU ✦</p>
+        <h3>Your Another Most Listened Song</h3>
+        <p class="music-artist">Another melody to remember</p>
+
+        <audio id="birthdaySong2" preload="metadata">
+            <source src="images/audio2.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="music-progress">
+            <span id="currentTime2">0:00</span>
+            <input type="range" id="progressBar2"
+                   min="0" max="100" value="0">
+            <span id="duration2">0:00</span>
+        </div>
+
+        <button id="playMusic2" class="music-button">
+            ▶ Play
+        </button>
+    </div>
+</section>
+
+
+
+
+    <!-- Video viewer -->
+    <div class="video-viewer" id="videoViewer">
+
+        <button class="viewer-close" id="viewerClose">×</button>
+
+        <div class="video-player-box">
+            <video id="memoryVideo" controls playsinline>
+                <source id="videoSource" src="" type="video/mp4">
+                Your browser does not support this video.
+            </video>
+        </div>
+
+        <p id="videoTitle">Memory No. 01 ♡</p>
+    </div>
+
+    <!-- Continue button -->
+    <footer class="video-footer">
+        <p>Every memory is a little treasure ♡</p>
+        <a href="cake.html" class="continue-video">
+            Continue to the next surprise →
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

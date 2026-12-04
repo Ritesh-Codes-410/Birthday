@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Letter For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="msg-background">
+        <div class="msg-stars"></div>
+        <div class="msg-glow"></div>
+    </div>
+
+    <main class="letter-scene">
+
+        <div class="intro-text" id="introText">
+            <p class="small-heading">A little something from me</p>
+            <h1>A Letter For You</h1>
+            <p class="instruction">Click the letter to open it</p>
+        </div>
+
+        <!-- Envelope -->
+        <div class="envelope-area" id="envelopeArea">
+
+            <button
+                class="envelope"
+                id="envelope"
+                type="button"
+                aria-label="Open the letter"
+                aria-expanded="false"
+            >
+                <div class="envelope-back"></div>
+
+                <div class="letter-preview"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-front"></div>
+
+                <div class="wax-seal">
+                    <span>♥</span>
+                </div>
+            </button>
+
+        </div>
+
+        <!-- The actual letter -->
+        <article class="letter-paper" id="letterPaper">
+
+            <div class="flower flower-top-left">✿ ❀</div>
+            <div class="flower flower-top-right">❀ ✿</div>
+            <div class="flower flower-bottom-left">❀ ✿</div>
+            <div class="flower flower-bottom-right">✿ ❀</div>
+
+            <div class="letter-content">
+
+                <p class="letter-date">A little note, written with care</p>
+
+                <h2>Dear Diyuu🎀,</h2>
+
+                <div class="message-area">
+                    Special Person Special Day
+                    A cute girl Special Day 
+                    <p class="your-message">
+                    December 6th,2026
+                    20th Mangsir,2083 
+                    4:12 AM
+                    </p>
+
+                    <!-- WRITE YOUR PERSONAL MESSAGE ABOVE THIS LINE -->
+                </div>
+
+                <div class="letter-ending">
+                    <p>With warm wishes,</p>
+                    <p class="signature">Someone who wishes you well ♡</p>
+                </div>
+
+            </div>
+
+            <button class="close-letter" id="closeLetter" type="button">
+                Close Letter
+            </button>
+
+            <a href="photo.html" class="next-page" id="nextPage">
+                Continue to the memories →
+            </a>
+
+        </article>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

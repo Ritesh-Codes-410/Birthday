@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Birthday Magic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="cake-page">
+
+    <div class="cake-night-sky">
+        <div class="cake-moon"></div>
+        <div class="cake-stars"></div>
+        <div class="cake-glow"></div>
+    </div>
+
+    <div id="cakeParticles" class="cake-particles"></div>
+
+    <!-- STEP 1: BALLOONS -->
+    <section id="balloonScene" class="balloon-scene">
+        <div class="cake-heading">
+            <p class="cake-small-heading">A little birthday surprise</p>
+            <h1>Let's Celebrate! ♡</h1>
+            <p>Pop all the balloons to reveal your surprise.</p>
+        </div>
+
+        <div id="balloonArea" class="balloon-area">
+            <button class="birthday-balloon pink-balloon" aria-label="Pop balloon">♡</button>
+            <button class="birthday-balloon blue-balloon" aria-label="Pop balloon">✦</button>
+            <button class="birthday-balloon cream-balloon" aria-label="Pop balloon">♡</button>
+            <button class="birthday-balloon purple-balloon" aria-label="Pop balloon">✧</button>
+            <button class="birthday-balloon pink-balloon" aria-label="Pop balloon">✦</button>
+            <button class="birthday-balloon blue-balloon" aria-label="Pop balloon">♡</button>
+            <button class="birthday-balloon cream-balloon" aria-label="Pop balloon">✧</button>
+        </div>
+
+        <p id="balloonProgress" class="balloon-progress">
+            0 / 7 balloons popped
+        </p>
+    </section>
+
+
+    <!-- STEP 2: BIRTHDAY CAKE -->
+    <section id="birthdayScene" class="birthday-scene">
+
+        <div class="cake-heading">
+            <p class="cake-small-heading">A special moment</p>
+            <h1>Happy Birthday! ♡</h1>
+            <p>Today is all about you.</p>
+        </div>
+
+        <div class="cake-stage">
+
+            <!-- Cake candles -->
+            <div id="cakeCandles" class="cake-candles">
+                <div class="candle candle-one">
+                    <span class="candle-flame"></span>
+                </div>
+                <div class="candle candle-two">
+                    <span class="candle-flame"></span>
+                </div>
+                <div class="candle candle-three">
+                    <span class="candle-flame"></span>
+                </div>
+                <div class="candle candle-four">
+                    <span class="candle-flame"></span>
+                </div>
+                <div class="candle candle-five">
+                    <span class="candle-flame"></span>
+                </div>
+            </div>
+
+            <!-- Cake -->
+            <div id="birthdayCake" class="birthday-cake">
+
+                <div class="cake-top">
+                    <div class="cake-top-decoration">♡ ✦ ♡</div>
+                </div>
+
+                <div class="cake-body">
+                    <div class="cake-icing"></div>
+                    <div class="cake-icing-drips"></div>
+                    <div class="cake-ribbon"></div>
+                    <div class="cake-flowers">✿　✿　✿</div>
+                </div>
+
+                <div class="cake-base"></div>
+
+                <!-- One big slice -->
+                <div id="cakeSlice" class="cake-slice">
+                    <div class="slice-top"></div>
+                    <div class="slice-cream"></div>
+                    <div class="slice-side"></div>
+                </div>
+            </div>
+
+            <!-- Plate -->
+            <div id="slicePlate" class="slice-plate">
+                <span>♡</span>
+            </div>
+        </div>
+
+
+        <!-- Wish step -->
+        <div id="wishStep" class="cake-step">
+            <h2>Make a Wish ✨</h2>
+            <p>Close your eyes and make a little wish.</p>
+            <button id="wishButton" class="cake-button">
+                Make a Wish
+            </button>
+        </div>
+
+        <!-- Countdown step -->
+        <div id="countdownStep" class="cake-step hidden">
+            <h2 id="countdownNumber" class="countdown-number">5</h2>
+            <p id="countdownText">Make your wish...</p>
+        </div>
+
+        <!-- Cutting step -->
+        <div id="cutStep" class="cake-step hidden">
+            <h2>Time for Cake! 🎂</h2>
+            <p>Let's save a big slice just for you.</p>
+            <button id="cutButton" class="cake-button">
+                Cut the Cake ♡
+            </button>
+        </div>
+
+        <!-- Final step -->
+        <div id="finalStep" class="cake-step hidden">
+            <h2>Enjoy Today! ♡</h2>
+            <p>May your day be filled with little moments of happiness.</p>
+            <a href="message.html" class="cake-button final-cake-button">
+                One Last Surprise →
+            </a>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
